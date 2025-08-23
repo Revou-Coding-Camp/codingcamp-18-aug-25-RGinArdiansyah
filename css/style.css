@@ -1,0 +1,5 @@
+body {
+    justify-items: anchor-center;
+    height: 100vh;
+    place-content: center;
+}
